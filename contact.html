@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact & Devis - IC Maçonnerie</title>
+    <link rel="stylesheet" href="ic_maconnerie.css">
+    <link href="https://fonts.googleapis.com/css2?family=Anton+SC&family=Manrope:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="header-section">
+        <div class="top-bar container">
+            <div class="logo">Logo</div>
+            <nav class="main-nav">
+                <a href="index.html">Accueil</a>
+                <a href="realisations.html">Réalisations</a>
+                <a href="contact.html">Contact</a> <a href="#">Entreprise <span>&#9660;</span></a>
+            </nav>
+            <button class="menu-button">Menu</button>
+        </div>
+        <div class="hero-content container">
+            <h1>CONTACTEZ IC MAÇONNERIE</h1>
+            <p>Nous sommes basés à Montluel. Discutons de votre projet en Ain et Rhône-Alpes.</p>
+        </div>
+    </header>
+
+    <section class="contact-main-section">
+        <div class="container contact-grid">
+            
+            <div class="contact-form-col">
+                <h2>DEMANDEZ VOTRE DEVIS GRATUIT</h2>
+                <p class="form-intro-text">Décrivez-nous votre projet (rénovation, construction, petits travaux) et nous vous recontacterons dans les 48 heures.</p>
+
+                <form class="devis-form" action="/submit-form" method="POST">
+                    
+                    <div class="form-group-row">
+                        <div class="form-group">
+                            <label for="nom">Nom et Prénom *</label>
+                            <input type="text" id="nom" name="nom" required placeholder="Votre nom complet">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" required placeholder="exemple@domaine.fr">
+                        </div>
+                    </div>
+
+                    <div class="form-group-row">
+                        <div class="form-group">
+                            <label for="telephone">Téléphone *</label>
+                            <input type="tel" id="telephone" name="telephone" required placeholder="06 00 00 00 00">
+                        </div>
+                        <div class="form-group">
+                            <label for="ville">Ville du Projet *</label>
+                            <input type="text" id="ville" name="ville" required placeholder="Ex: Montluel">
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="type-projet">Type de Projet *</label>
+                        <select id="type-projet" name="type-projet" required>
+                            <option value="" disabled selected>Choisir une catégorie</option>
+                            <option value="Construction">Construction neuve (Maison, Extension)</option>
+                            <option value="Rénovation">Rénovation (Façade, Murs, Sol)</option>
+                            <option value="PetitsTravaux">Petits travaux / Dépannage (Réparation, Entretien)</option>
+                            <option value="Autre">Autre</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="description">Description de votre Projet *</label>
+                        <textarea id="description" name="description" rows="5" required placeholder="Décrivez la nature des travaux, les surfaces approximatives et vos délais souhaités."></textarea>
+                    </div>
+
+                    <div class="form-group checkbox-group">
+                        <input type="checkbox" id="rgpd" name="rgpd" required>
+                        <label for="rgpd">J'accepte d'être recontacté et j'ai lu la <a href="#" class="link">politique de confidentialité</a>. *</label>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-submit">
+                        Envoyer ma Demande de Devis
+                    </button>
+                </form>
+            </div>
+            
+            <div class="contact-details-col">
+                <div class="contact-info-block">
+                    <h3>INFORMATIONS CLÉS</h3>
+
+                    <div class="info-item">
+                        <span class="icon">📞</span>
+                        <div class="text-content">
+                            <h4>Téléphone</h4>
+                            <p><a href="tel:+33478888888" class="link">+33 4 78 XX XX XX</a></p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <span class="icon">📧</span>
+                        <div class="text-content">
+                            <h4>Email</h4>
+                            <p><a href="mailto:contact@ic-maconnerie.fr" class="link">contact@ic-maconnerie.fr</a></p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <span class="icon">📍</span>
+                        <div class="text-content">
+                            <h4>Adresse du Bureau / Siège</h4>
+                            <p>12 Rue de l'Artisanat, 01120 Montluel</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <span class="icon">⏱️</span>
+                        <div class="text-content">
+                            <h4>Horaires d'Ouverture (Bureau/Accueil)</h4>
+                            <p>Lun - Ven : 8h00 - 12h00 / 13h30 - 17h30</p>
+                            <p>Sam - Dim : Fermé</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-map-block">
+                    <h3>ZONE D'INTERVENTION</h3>
+                    <div class="placeholder map-placeholder">
+                        <span class="placeholder-icon">Carte (Google Maps iFrame)</span>
+                    </div>
+                    <p class="map-note">Nous intervenons principalement sur Montluel, l'Ain (01) et ses alentours.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="col-logo">
+                <div class="logo">Logo</div>
+            </div>
+            <div class="col-links">
+                <h4>IC Maçonnerie</h4>
+                <ul>
+                    <li><a href="index.html">Services</a></li>
+                    <li><a href="realisations.html">Réalisations</a></li>
+                    <li><a href="#">Équipe</a></li>
+                    <li><a href="#">Région</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="col-links">
+                <h4>Informations</h4>
+                <ul>
+                    <li><a href="#">Mentions légales</a></li>
+                    <li><a href="#">Politique de confidentialité</a></li>
+                    <li><a href="#">CGV</a></li>
+                    <li><a href="#">Recrutement</a></li>
+                    <li><a href="#">Newsletter</a></li>
+                </ul>
+            </div>
+            <div class="col-links">
+                <h4>Suivez-nous</h4>
+                <ul>
+                    <li><a href="#">Facebook</a></li>
+                    <li><a href="#">Instagram</a></li>
+                    <li><a href="#">LinkedIn</a></li>
+                    <li><a href="#">YouTube</a></li>
+                    <li><a href="#">Pinterest</a></li>
+                </ul>
+            </div>
+            <div class="col-newsletter">
+                <h4>Abonnez-vous</h4>
+                <p>Restez informé de nos dernières réalisations et actualités.</p>
+                <form>
+                    <input type="email" placeholder="Votre email">
+                    <button type="submit">S'inscrire</button>
+                </form>
+                <p class="opt-in">En vous abonnant, vous acceptez notre politique de confidentialité.</p>
+            </div>
+        </div>
+        <div class="bottom-footer">
+            <div class="container">
+                <p>&copy; 2024 IC Maçonnerie. Tous droits réservés.</p>
+                <div class="legal-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookies Settings</a>
+                </div>
+                <div class="social-icons">
+                    <span>F</span><span>I</span><span>L</span><span>Y</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="ic_script.js"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-XXXXXXXXXX'); // Remplacer par votre ID de mesure
+    </script>
+</body>
+</html>
